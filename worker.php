@@ -73,53 +73,67 @@ $worker = mysqli_fetch_assoc($query);
             background: #f5f7f7;
         }
 
-        .worker-details {
-            width: 85%;
-            max-width: 1100px;
-            margin: 40px auto;
-            background: #fff;
-            border-radius: 12px;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
-            display: flex;
-            gap: 30px;
-            padding: 30px;
-        }
+.worker-details {
 
-        .avatar {
+    width: 100%;
 
-            width: 50px;
-            height: 50px;
+    background: #fff;
 
-            margin: auto;
+    border-radius: 12px;
 
-            border-radius: 10%;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
 
-            background: #eef7f7;
+    display: flex;
 
-            display: flex;
+    align-items: center;
 
-            justify-content: center;
+    gap: 20px;
 
-            align-items: center;
+    padding: 20px;
 
-            font-size: 90px;
-        }
+    box-sizing: border-box;
 
-        .worker-info {
+}
+.worker-detail {
+    flex: 1;
+}
+
+.avatar {
+
+    margin=auto;
+    width: 80px;
+    height: 80px;
+
+    border-radius: 50%;
+
+    background: #eef7f7;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 45px;
+
+    flex-shrink: 0;
+}
+       .worker-info {
             flex: 1;
         }
 
-        .worker-info h1 {
-            color: #2B7A78;
-            margin-bottom: 15px;
-        }
+.worker-info h1 {
+    color: #2B7A78;
+    margin: 0 0 10px;
+    font-size: 24px;
+}
 
-        .worker-info p {
-            font-size: 16px;
-            color: #555;
-            line-height: 1.7;
-            margin: 10px 0;
-        }
+.worker-info p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+    margin: 6px 0;
+}
 
         .worker-info h2 {
             color: #2B7A78;
@@ -145,18 +159,17 @@ $worker = mysqli_fetch_assoc($query);
             color: #b02a37;
         }
 
-        .btn {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 12px 25px;
-            background: #2B7A78;
-            color: #fff;
-            text-decoration: none;
-            border-radius: 6px;
-            font-weight: bold;
-            transition: .3s;
-        }
+.btn {
 
+    display:block;
+
+    text-align:center;
+
+    margin-top:15px;
+
+    padding:10px;
+
+}
         .btn:hover {
             background: #205e5c;
         }
@@ -167,20 +180,7 @@ $worker = mysqli_fetch_assoc($query);
             justify-content: space-around;
         }
 
-        @media(max-width:768px) {
-
-            .worker-details {
-                flex-direction: column;
-                width: 95%;
-                padding: 20px;
-            }
-
-            .worker-details img {
-                width: 100%;
-                height: 250px;
-            }
-
-        }
+       
     </style>
 
 </head>
